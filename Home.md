@@ -1,14 +1,14 @@
     Welcome to wiki!Stavix latest News and new product you can find here http://www.stavix.cn For more than one card running on the same computer, see https://github.com/STAVIX/Multi-Cards-Usage.git
 
-# Stavix user guide
-## Downloading
-
+# **Stavix user guide**
+## **Downloading**
+```
 git clone https://github.com/STAVIX/media_build.git
 
 git clone --depth=1 https://github.com/STAVIX/linux_media.git -b latest ./media
-
-## Drive install and building
-
+```
+## **Drive install and building**
+```
 cd media_build
 
 make dir DIR=../media
@@ -20,9 +20,9 @@ make -j4
 sudo make install
 
 sudo reboot
-
-## Upgrading sources and re-installing
-
+```
+## **Upgrading sources and re-installing**
+```
 ~ $ cd media
 
 ~/media $ git remote update
@@ -42,15 +42,15 @@ sudo reboot
 (now you can reboot or unload/reload modules manually:)
 
 ~/media_build $ sudo reboot
-
-## Install dvblast and vlc
-
+```
+## **Install dvblast and vlc**
+```
 sudo apt-get install dvblast
 
 sudo apt-get install vlc
-
-## Install mumudvb
-
+```
+## **Install mumudvb**
+```
 apt-get install git subversion make gcc libtool gettext dvb-apps
 
 git clone https://code.videolan.org/videolan/libdvbcsa.git
@@ -80,11 +80,11 @@ autoreconf -i -f
 make
 
 sudo make install
-
-## FAQ
-
+```
+## **FAQ**
+```
 If you find module load errors like "module has wrong symbol version", this means that there still are old modules from your previous Media Tree installation (usually duplicated modules in two different places).
 
-sudo rm -rf /lib/modules/$(uname -r)/kernel/drivers/media/*
-
+sudo rm -rf /lib/modules/ $(uname -r) /kernel/drivers/media/*
+```
 thank you!
