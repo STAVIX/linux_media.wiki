@@ -85,6 +85,6 @@ sudo make install
 
 If you find module load errors like "module has wrong symbol version", this means that there still are old modules from your previous Media Tree installation (usually duplicated modules in two different places).
 
-sudo rm -rf /lib/modules/ uname -r /kernel/drivers/media/*
+sudo rm -rf /lib/modules/ $(uname -r) /kernel/drivers/media/*
 
 thank you!
