@@ -8,7 +8,7 @@ git clone https://github.com/STAVIX/media_build.git
 
 git clone --depth=1 https://github.com/STAVIX/linux_media.git -b latest ./media
 ```
-## **Drive install and building**
+## **Driver install and building**
 ```
 cd media_build
 
