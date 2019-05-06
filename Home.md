@@ -25,6 +25,7 @@ sudo reboot
 ## **Firmware**
 ```
 git clone https://github.com/STAVIX/Stavix-tuner-firmware
+
 sudo cp Stavix-tuner-firmware/* /lib/firmware/
 ```
 ## **Upgrading sources and re-installing**
