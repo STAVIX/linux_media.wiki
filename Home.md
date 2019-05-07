@@ -2,6 +2,12 @@ Welcome to wiki!Stavix latest News and new product you can find here http://www.
 For more than one card running on the same computer, see https://github.com/STAVIX/Multi-Cards-Usage.git
 
 # **Stavix user guide**
+## **Firmware**
+```
+git clone https://github.com/STAVIX/Stavix-tuner-firmware
+
+sudo cp Stavix-tuner-firmware/* /lib/firmware/
+```
 ## **Downloading**
 ```
 git clone https://github.com/STAVIX/media_build.git
@@ -21,12 +27,6 @@ make -j4
 sudo make install
 
 sudo reboot
-```
-## **Firmware**
-```
-git clone https://github.com/STAVIX/Stavix-tuner-firmware
-
-sudo cp Stavix-tuner-firmware/* /lib/firmware/
 ```
 ## **Upgrading sources and re-installing**
 ```
