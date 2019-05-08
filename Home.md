@@ -22,7 +22,7 @@ make dir DIR=../media
 
 make allyesconfig
 
-make -j4
+make -j8
 
 sudo make install
 
