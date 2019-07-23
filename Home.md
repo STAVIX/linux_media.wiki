@@ -3,7 +3,7 @@ For more than one card running on the same computer, see https://github.com/STAV
 
 # **Stavix user guide**
 ## **Note**
- If you are a newly installed system and install this drive for the first time, you need to prioritize the following library files
+ If you are a newly installed system(ubuntu 18.04 or above) and install this drive for the first time, you need to prioritize the following library files
 ```
 sudo apt-get install gcc
 sudo apt-get install patchutils
